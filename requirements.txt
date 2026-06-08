@@ -1,0 +1,23 @@
+# SARDRN GUI — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core deep learning ──────────────────────────────────────────────────────
+torch>=2.1.0          # PyTorch (install GPU build separately if needed)
+torchvision>=0.16.0   # Companion to torch
+
+# ── SAR / remote sensing ────────────────────────────────────────────────────
+rasterio>=1.3.9       # GeoTIFF read/write with georeferencing
+numpy>=1.24.0         # Numerical arrays
+
+# ── Image utilities ─────────────────────────────────────────────────────────
+matplotlib>=3.7.0     # Preview PNG generation
+Pillow>=10.0.0        # Image resize for comparison PNG
+
+# ── Gradio web UI ───────────────────────────────────────────────────────────
+gradio>=4.26.0        # Web interface
+
+# ── Optional (metrics / analysis) ───────────────────────────────────────────
+scikit-image>=0.21.0  # PSNR / SSIM evaluation
+scipy>=1.11.0         # SSI metric (signal.convolve2d)
+pandas>=2.0.0         # Metrics CSV export
+tqdm>=4.65.0          # Progress bars in console
